@@ -1,0 +1,67 @@
+/* 공통 변수 */
+:root{
+    /* 색상 */
+    --color-white:#fff;
+    --color-point1:#ff6625;
+    --color-point2:#993d16;
+    --color-black:#000;
+    --color-gray-ft:#f5f5f5;
+    /* 글꼴(desktop) */
+    --main-title70-d:4.375rem;
+    --main-subtitle55-d:3.438rem;
+    --main-content20-d:1.25rem;
+    --main-sponsor34-d:2.125rem;
+    --main-question26-d:1.625rem;
+    /* 글꼴(tablet) */
+    --main-title50-t:3.125rem;
+    --main-subtitle40-t:2.5rem;
+    --main-content16-t:1.0rem;
+    --main-sponsor22-t-m:1.375rem;
+    --main-question20-t-m:1.25rem;
+    /* 글꼴(mobile) */
+    --main-title30-m:1.875rem;
+    --main-subtitle25-m:1.563rem;
+    --main-content14-m:0.875rem;
+    /* 행간,자간 */
+    --line150:1.5;
+    --line130:1.3;
+    --letter-minus2:-0.02rem;
+    --weight-medium:500;
+    --weight-semi-bold:600;
+    --weight-bold:700;
+}
+/* 공통 cmmon.css */
+
+#wrap .bg {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+#wrap .bg .container {
+    max-width:1250px; min-width:320px; height: 100vh; margin:0 auto;
+    /* background:rgba(255,255,0,0.5); 테스트용 */
+
+}
+#wrap .bg .container .sponsor_btn {
+    background:linear-gradient(var(--color-point1),var(--color-point2));
+    font-size: var(--main-sponsor34-d);
+    width: 400px; height: 84px;
+    font-weight:var(--weight-bold);color: var(--color-white);
+    border-radius: 50px;
+    display:flex; flex-flow:row nowrap; justify-content: center;align-items: center;
+}
+#wrap .bg .container .sponsor_btn img {
+    margin-left: 20px;
+}
+#wrap .bg .container h2 {
+    font-size:var(--main-subtitle55-d);
+    text-align: center;
+    line-height:var(--line130));
+    letter-spacing:var(--letter-minus2);
+    font-weight: var(--weight-semi-bold);
+}
+#wrap .bg .container h2+p {
+    font-size: var(--main-content20-d);
+    line-height: var(--line150);
+    letter-spacing: var(--letter-minus2);
+}
