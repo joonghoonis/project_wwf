@@ -93,7 +93,7 @@
     }
     #wrap .row4 #wwf_msg1 p:nth-child(3) {
         width:100%; height: 500px;
-        background-image: url(./images/50_bear.jpg);
+        background-image: url(../images/50_bear.jpg);
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;

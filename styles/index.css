@@ -1,7 +1,7 @@
 #wrap {}
 /* ----------------------------1행 */
 #wrap .row1 {
-    background-image: url(./images/main_bg.jpg);
+    background-image: url(../images/main_bg.jpg);
     position: relative;
 }
 #wrap .row1::after {
@@ -49,7 +49,7 @@
 #wrap .row1 #visual .sponsor_question_btn img {}
 #wrap .row1 #visual .sponsor_question_btn span {font-weight:var(--weight-medium);font-size: var(--main-question26-d);}
 /* ----------------------------2행 */
-#wrap .row2 {    background-image: url(./images/quiz_bg.jpg);}
+#wrap .row2 {    background-image: url(../images/quiz_bg.jpg);}
 #wrap .row2 #quiz {
     display:grid;
     grid-template-columns: repeat(2, 1fr);
@@ -71,9 +71,9 @@
     margin-bottom: 20px;
 }
 #wrap .row2 #quiz .quiz_list #quiz_frm .list li input[id^=q] {display:none;}
-#wrap .row2 #quiz .quiz_list #quiz_frm .list li input[id^=q]:checked +label {background-image: url(./images/check_on.png);}
+#wrap .row2 #quiz .quiz_list #quiz_frm .list li input[id^=q]:checked +label {background-image: url(../images/check_on.png);}
 #wrap .row2 #quiz .quiz_list #quiz_frm .list li label {
-    background-image: url(./images/check_off.png);
+    background-image: url(../images/check_off.png);
     background-repeat: no-repeat;
     background-size: 24px;
     line-height:30px;
@@ -126,7 +126,7 @@
     float: right;font-size: var(--main-content20-d);}
 /* ----------------------------3행 */
 #wrap .row3 {
-    background-image: url(./images/video_bg.jpg);
+    background-image: url(../images/video_bg.jpg);
     padding:180px 0;
 }
 #wrap .row3 #stroy {
@@ -144,7 +144,7 @@
 #wrap .row3 #stroy .sponsor_btn img {}
 /* ----------------------------4행 */
 #wrap .row4 {
-    background-image: url(./images/50_bg.jpg);
+    background-image: url(../images/50_bg.jpg);
     height: max-content;
     padding: 250px 0;
 }
@@ -214,18 +214,18 @@
     background-color: var(--color-white);
 }
 #wrap .row5 #wwf_msg2 .msg_card_wrap li:nth-child(1) dl {
-    background-image: url(./images/card_crisis_001.jpg);
+    background-image: url(../images/card_crisis_001.jpg);
     background-repeat: no-repeat;
     background-size: cover;
 }
 #wrap .row5 #wwf_msg2 .msg_card_wrap li:nth-child(2) dl {
-    background-image: url(./images/card_crisis_002.jpg);
+    background-image: url(../images/card_crisis_002.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     
 }
 #wrap .row5 #wwf_msg2 .msg_card_wrap li:nth-child(3) dl {
-    background-image: url(./images/card_crisis_003.jpg);
+    background-image: url(../images/card_crisis_003.jpg);
     background-repeat: no-repeat;
     background-size: cover;
 }
