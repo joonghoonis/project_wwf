@@ -56,7 +56,7 @@
 #wrap .bg .container h2 {
     font-size:var(--main-subtitle55-d);
     text-align: center;
-    line-height:var(--line130));
+    line-height:var(--line130);
     letter-spacing:var(--letter-minus2);
     font-weight: var(--weight-semi-bold);
 }
